@@ -4,7 +4,7 @@
 # This file provides fixed versions for pip-audit security scanning
 
 # YAML configuration file handling (optional but recommended)
-pyyaml==6.0.3
+pyyaml==6.0.4
 
 # Safe XML parsing for JUnit evidence
 defusedxml==0.7.1
